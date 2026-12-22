@@ -1,5 +1,15 @@
 # Study Timer
 
+## DISCLAIMER
+
+This entire app was created with AI. I as the contributor only prompt engineered it and asked it to run in a blank folder. I manually reviewed every line that was created.
+
+## Project Information
+
+This project was created as a personal productivity tool to help manage study sessions and maintain focus. The goal was to create a simple, distraction-free timer with a clean interface.
+
+## Description
+
 A quiet, dark-themed JavaFX countdown timer for study sessions.
 
 ## Running
